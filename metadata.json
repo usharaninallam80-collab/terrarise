@@ -1,0 +1,8 @@
+
+{
+  "name": "Bhoomi - Lands for Dreams",
+  "description": "A rural-first, multi-language land rental platform for India, connecting land owners and seekers with AI-assisted guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
